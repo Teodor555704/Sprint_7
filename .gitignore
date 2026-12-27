@@ -1,0 +1,4 @@
+__pycache__/
+allure-results/
+.venv/
+.pytest_cache/
