@@ -9,6 +9,20 @@
 - **Создание заказа** — с каждым из цветов (BLACK, GREY, оба, ни одного), возврат номера трека
 - **Список заказов** — получение списка заказов
 
+## Структура проекта
+
+```
+Sprint_7/
+├── conftest.py                  # фикстуры pytest: создание и удаление курьера
+├── helpers.py                   # эндпоинты, генерация данных, вспомогательные запросы
+├── requirements.txt             # зависимости проекта
+└── tests/
+    ├── test_create_courier.py   # тесты создания курьера
+    ├── test_create_order.py     # тесты создания заказа
+    ├── test_login_courier.py    # тесты авторизации курьера
+    └── test_orders_list.py      # тесты списка заказов
+```
+
 ## Стек
 
 - Python 3.13+
@@ -16,5 +30,12 @@
 - requests
 - allure-pytest
 
-## Структура проекта
+## Запуск
 
+```
+pip install -r requirements.txt
+pytest --alluredir=allure-results
+allure serve allure-results
+```
+
+Итог прогона: 15 тестов, 100% passed.
